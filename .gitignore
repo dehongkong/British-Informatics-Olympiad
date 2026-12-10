@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors / tooling
+.vscode/
+.idea/
+.claude/
+.impeccable/
+.DS_Store
+
+# Accidental artifacts from stray shell redirects
+nul
+BIO
+
+# Exact duplicate of BIO 2026 q2a.py
+2026 q2a.txt
+
+# Local working / scratch files
+reverse_bio.py
+test_bio.py
+test_debug.py
+test_cases.txt
