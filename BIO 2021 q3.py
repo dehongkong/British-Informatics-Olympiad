@@ -14,7 +14,7 @@ def rotate(perm):
     perm.append(temp)
     return perm
 
-def dfs(begin):
+def bfs(begin):
     visited = set()
     q = deque(begin)
     while q:
@@ -45,9 +45,9 @@ def dfs(begin):
             visited.add(out3)
             q.append([out3, count+1])
         #print(q)
-    return "UwU"
+    return -1
 
 b = list(input())
 length = len(b)
 begin = [[(), 0]]
-print(dfs(begin))
+print(bfs(begin))

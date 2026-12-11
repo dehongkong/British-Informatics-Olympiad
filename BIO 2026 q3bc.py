@@ -1,6 +1,6 @@
 from collections import deque
 
-def dfs(n): #maps all possiblites
+def bfs(n): #maps all possiblites
     if n <= 9:
         return 
     length = len(str(n))
@@ -31,5 +31,5 @@ def dfs(n): #maps all possiblites
     return
 n = int(input())
 possible = set()
-dfs(n)
+bfs(n)
 print(len(possible))

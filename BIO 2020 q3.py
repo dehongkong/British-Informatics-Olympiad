@@ -1,6 +1,6 @@
 from collections import deque
 
-def dfs():
+def bfs():
     q = deque([[[],0]])
     while q:
         #print(q)
@@ -27,7 +27,7 @@ a,b,c = map(int, input().split())
 n = int(input()) -1
 
 poss = []
-dfs()
+bfs()
 #print(poss)
 ans = poss[n]
 ans = [chr(i+65) for i in ans]

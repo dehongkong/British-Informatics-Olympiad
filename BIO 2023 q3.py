@@ -3,7 +3,7 @@
 from collections import deque
 import copy
 
-def dfs(begin, end): #finds the num of moves
+def bfs(begin, end): #finds the num of moves
     visited = set()
     q = deque()
     q.append([begin, 0])
@@ -66,7 +66,7 @@ for i in range(len(begin_temp)):
         end.append([])
     else:
         end.append(list(end_temp[i]))
-ans = dfs(begin, end)
+ans = bfs(begin, end)
 if ans is None:
     print(0)
 else:
